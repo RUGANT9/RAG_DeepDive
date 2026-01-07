@@ -1,0 +1,10 @@
+langchain>=0.1.0
+langchain-community
+langchain-text-splitters
+langchain-core
+faiss-cpu
+pypdf
+sentence-transformers
+transformers
+accelerate
+torch
